@@ -4,6 +4,7 @@ type Query {
 
 type Mutation {
     createBook(name: String!, pageCount: Int!, authorId: String!): Book
+    deleteBook(id: String!): Boolean
 }
 
 type Book {

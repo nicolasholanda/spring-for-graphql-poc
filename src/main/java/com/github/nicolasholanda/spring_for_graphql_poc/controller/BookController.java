@@ -27,4 +27,9 @@ public class BookController {
     public Book createBook(@Argument String name, @Argument int pageCount, @Argument String authorId) {
         return Book.createBook(name, pageCount, authorId);
     }
+
+    @MutationMapping
+    public boolean deleteBook(@Argument String id) {
+        return Book.deleteBook(id);
+    }
 }

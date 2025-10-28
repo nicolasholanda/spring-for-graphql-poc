@@ -25,4 +25,8 @@ public record Book (String id, String name, int pageCount, String authorId) {
         books.add(newBook);
         return newBook;
     }
+
+    public static boolean deleteBook(String id) {
+        return books.removeIf(book -> book.id.equals(id));
+    }
 }
